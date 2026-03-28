@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzay Hukuku ve Yönetişim Portalı</title>
+    <style>
+        :root {
+            --accent-blue: #00a8ff;
+            --text-white: #ffffff;
+            --card-bg: rgba(10, 20, 40, 0.9);
+            --border-blue: rgba(0, 168, 255, 0.4);
+        }
+
+        body {
+            background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #dcdde1;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.95);
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-blue);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--accent-blue); }
+
+        .container {
+            max-width: 1100px;
+            margin: 100px auto 40px;
+            padding: 20px;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 50px;
+            margin-bottom: 40px;
+            border-radius: 20px;
+            border: 1px solid var(--border-blue);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1, h2, h3 { 
+            color: var(--accent-blue); 
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h1 { border-bottom: 2px solid var(--accent-blue); padding-bottom: 15px; margin-bottom: 30px; }
+
+        .policy-item {
+            border-left: 4px solid var(--accent-blue);
+            padding-left: 20px;
+            margin: 30px 0;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 20px;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .policy-tag {
+            background: var(--accent-blue);
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .kaynak-link {
+            color: #4db8ff;
+            text-decoration: none;
+            word-break: break-all;
+            font-size: 0.85rem;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .kaynak-link:hover { text-decoration: underline; color: #fff; }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0,0,0,0.9);
+            color: var(--accent-blue);
+            font-weight: bold;
+        }
+
+        strong { color: var(--accent-blue); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#giris">Giriş</a>
+        <a href="#amac">Araştırma Amacı</a>
+        <a href="#politikalar">Politika Önerileri</a>
+        <a href="#sonuc">Sonuç</a>
+        <a href="#kaynakca">Kaynakça</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="giris">
+            <h1>1. GİRİŞ</h1>
+            <p>Uzay hukuku literatürü, büyük ölçüde <strong>Outer Space Treaty</strong> ile belirlenen temel ilkeler etrafında şekillenmiştir. Bu antlaşma, uzayın tüm insanlığın ortak mirası olduğunu ve hiçbir devletin egemenlik iddiasında bulunamayacağını ortaya koyarak uluslararası uzay hukukunun normatif temelini oluşturmuştur. Bununla birlikte, günümüzde uzay faaliyetlerinin çeşitlenmesi ve özellikle özel sektörün artan rolü, bu klasik çerçevenin yeterliliğini tartışmalı hale getirmiştir.</p>
+            <p><strong>Jakhu ve Freeland (2017)</strong>, uzay hukukunun yalnızca yazılı kurallardan ibaret olmadığını, aynı zamanda devlet pratiği ve teamül hukuku ile şekillendiğini vurgulamaktadır. Literatürde öne çıkan bir diğer dönüşüm ise uzay faaliyetlerinin devlet merkezli yapıdan çok aktörlü bir sisteme evrilmesidir. <strong>von der Dunk (2011)</strong>, özel uzay uçuşlarının artışıyla birlikte küresel ölçekte bağlayıcı ve bütüncül bir denetim mekanizmasının bulunmadığını belirtmektedir.</p>
+            
+            <p>Uzay ortamına ilişkin teknik riskler de hukuki tartışmaların merkezindedir. <strong>Kessler ve Cour-Palais (1978)</strong> tarafından ortaya konan ve "Kessler Sendromu" olarak bilinen yörüngedeki enkaz üretim süreci, günümüzde somut bir tehdit haline gelmiştir. Boley ve Byers (2021), düşük Dünya yörüngesindeki uydu sayısının artışının hem çarpışma riskini hem de çevresel etkileri artırdığını göstermektedir.</p>
+        </section>
+
+        <section id="amac">
+            <h2>2. ARAŞTIRMANIN AMACI</h2>
+            <p>Bu çalışmanın temel amacı, uzay hukukunun mevcut yapısını çok boyutlu bir perspektiften inceleyerek, yeni uzay çağında ortaya çıkan yapısal sorunları belirlemek ve bu sorunlara yönelik uygulanabilir, sürdürülebilir ve adil politika önerileri geliştirmektir. Araştırma, uzay hukukunu yalnızca normatif bir çerçeve değil; teknik, ekonomik ve çevresel boyutları olan dinamik bir yönetişim alanı olarak ele almaktadır.</p>
+            <p>Çalışma kapsamında hedeflenen temel çıktılar şunlardır:</p>
+            <ul>
+                <li>Uzay faaliyetlerinde ortaya çıkan yeni risk alanlarını belirlemek.</li>
+                <li>Uzay çöpleri, trafiği ve kaynak kullanımı konularını değerlendirmek.</li>
+                <li>Özel sektörün rolünü hukuki açıdan incelemek.</li>
+                <li>Uzay kaynaklarının kullanımında "müşterek fayda" ile "özel mülkiyet" arasında denge kuran hibrit bir model önermek.</li>
+            </ul>
+        </section>
+
+        <section id="politikalar">
+            <h2>3. POLİTİKA ÖNERİLERİ</h2>
+
+            <div class="policy-item">
+                <span class="policy-tag">Problem 1: Hukuki Yetersizlik</span>
+                <h3>Uluslararası Uzay Otoritesi</h3>
+                <p>Bağlayıcı yetkilere sahip <strong>Uluslararası Uzay Otoritesi</strong> kurulmalıdır. Tüm faaliyetler bu otorite tarafından lisanslanmalı, denetlenmeli ve ortak standartlar belirlenmelidir.</p>
+            </div>
+
+            <div class="policy-item">
+                <span class="policy-tag">Problem 2: Sürdürülebilirlik Krizi</span>
+                <h3>Uzay Çöpü Yönetim Sistemi</h3>
+                <p>Uydu görevleri sonunda zorunlu yörünge terk etme sistemi uygulanmalı, aktif enkaz temizleme teknolojileri desteklenmeli ve uluslararası bir raporlama sistemi kurulmalıdır.</p>
+            </div>
+
+            <div class="policy-item">
+                <span class="policy-tag">Problem 3: Yörünge Yoğunluğu</span>
+                <h3>Uzay Trafik Yönetim Sistemi (STM)</h3>
+                <p>Küresel bir uzay trafik kontrol sistemi kurulmalı, yörünge kullanımı düzenlenmeli ve gerçek zamanlı çarpışma önleme sistemleri zorunlu hale getirilmelidir.</p>
+            </div>
+
+            <div class="policy-item">
+                <span class="policy-tag">Problem 4: Hukuki Belirsizlik</span>
+                <h3>Hibrit Paylaşım Modeli & Uzay Temettü Fonu</h3>
+                <p>Uzay kaynakları kullanımı lisansa bağlanmalı ve ticari kazançlardan pay alınarak bir <strong>Uluslararası Uzay Temettü Fonu</strong> oluşturulmalıdır. Bu fon küresel fayda için kullanılmalıdır.</p>
+            </div>
+
+            <div class="policy-item">
+                <span class="policy-tag">Problem 5 & 6: Çevre ve Ekonomi</span>
+                <h3>"Kirleten Öder" Prensibi</h3>
+                <p>Uzay faaliyetlerinden doğan çevresel zararlar ekonomik olarak fiyatlandırılmalı, şirketlere uzay çöpü vergisi uygulanmalı ve sürdürülebilir teknolojiler teşvik edilmelidir.</p>
+            </div>
+        </section>
+
+        <section id="sonuc">
+            <h2>4. SONUÇ</h2>
+            <p>Uzay hukukunun mevcut yapısı, yeni uzay çağının dinamikleri karşısında yetersiz kalmaktadır. Klasik hukuk anlayışı, günümüzde ortaya çıkan çok aktörlü ve ticari faaliyetleri düzenlemek için yeterli değildir. Literatür taraması; hukuki yetersizlik, yönetişim eksikliği ve çevresel riskler olmak üzere üç temel yapısal sorunu doğrulamaktadır.</p>
+            <p>Uzay artık yalnızca keşfedilecek bir alan değil, düzenlenmesi ve korunması gereken bir <strong>küresel ortak varlıktır</strong>. Bu nedenle, uzay hukukunun güncellenmesi ve sürdürülebilir bir yönetişim modelinin oluşturulması kaçınılmazdır. Aksi takdirde, uzay gelecekte fırsat alanı olmaktan çıkıp yeni bir çatışma alanına dönüşme riski taşımaktadır.</p>
+        </section>
+
+        <section id="kaynakca">
+            <h2>KAYNAKÇA (APA 7)</h2>
+            
+            <p>Boley, A. C., & Byers, M. (2021). Satellite mega-constellations create risks in Low Earth Orbit...
+            <a class="kaynak-link" href="https://doi.org/10.1038/s41598-021-89909-7" target="_blank">https://doi.org/10.1038/s41598-021-89909-7</a></p>
+
+            <p>Deplano, R. (2021). The Artemis Accords: Evolution or revolution in international space law?
+            <a class="kaynak-link" href="https://doi.org/10.1017/S0020589321000212" target="_blank">https://doi.org/10.1017/S0020589321000212</a></p>
+
+            <p>Jakhu, R. S., & Freeland, S. (2016/2017). The Relationship Between the Outer Space Treaty...
+            <a class="kaynak-link" href="https://doi.org/10.2139/ssrn.3397145" target="_blank">https://doi.org/10.2139/ssrn.3397145</a></p>
+
+            <p>Kessler, D. J., & Cour-Palais, B. G. (1978). Collision frequency of artificial satellites...
+            <a class="kaynak-link" href="https://doi.org/10.1029/JA083iA06p02637" target="_blank">https://doi.org/10.1029/JA083iA06p02637</a></p>
+
+            <p>Lawrence, A., et al. (2022). The case for space environmentalism. Nature Astronomy.
+            <a class="kaynak-link" href="https://doi.org/10.1038/s41550-022-01655-6" target="_blank">https://doi.org/10.1038/s41550-022-01655-6</a></p>
+
+            <p>Muelhaupt, T. J., et al. (2019). Space traffic management in the new space era...
+            <a class="kaynak-link" href="https://doi.org/10.1016/j.jsse.2019.05.007" target="_blank">https://doi.org/10.1016/j.jsse.2019.05.007</a></p>
+
+            <p>von der Dunk, F. G. (2011). Space tourism, private spaceflight and the law...
+            <a class="kaynak-link" href="https://doi.org/10.1016/j.spacepol.2011.04.015" target="_blank">https://doi.org/10.1016/j.spacepol.2011.04.015</a></p>
+
+            <p>Yang, K., & Amongin, S. (2024). Assessing the Principle of Equitable Access...
+            <a class="kaynak-link" href="https://doi.org/10.3390/aerospace11100842" target="_blank">https://doi.org/10.3390/aerospace11100842</a></p>
+
+        </section>
+    </div>
+
+    <div class="footer">
+        <p>UZAY HUKUKU VE YÖNETİŞİM PORTALI - 2026</p>
+    </div>
+
+</body>
+</html>
